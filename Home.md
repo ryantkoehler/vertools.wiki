@@ -1,3 +1,3 @@
 Welcome to the vertools wiki!
 
-README is [https://github.com/ryantkoehler/vertools.wiki.git](https://github.com/ryantkoehler/vertools.wiki.git)
+README is [https://github.com/ryantkoehler/vertools/README](https://github.com/ryantkoehler/vertools/README)
